@@ -6,7 +6,7 @@
 /*   By: iisraa11 <iisraa11@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/22 12:23:14 by iisraa11          #+#    #+#             */
-/*   Updated: 2026/01/24 17:13:21 by iisraa11         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:07:40 by iisraa11         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ bool handleAdd(PhoneBook &phonebook)
     if (!contact.setFirstName()) return false;
     if (!contact.setLastName())  return false;
     if (!contact.setNickname())  return false;
+    if (!contact.setNumber()) return false;
+    if (!contact.setDarkestSecret()) return false;
 
     phonebook.addContact(contact);
     return true;
